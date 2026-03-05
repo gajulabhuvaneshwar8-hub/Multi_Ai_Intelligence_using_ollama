@@ -1,0 +1,6 @@
+flask
+requests
+pyttsx3
+vosk
+gevent
+gunicorn
